@@ -4,22 +4,45 @@
       <stop offset="0%" stop-color="#FFFDF9"/>
       <stop offset="100%" stop-color="#FAF7F2"/>
     </linearGradient>
+    <linearGradient id="sheen-critic-light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
     <clipPath id="card-clip-critic-light">
       <rect x="1.5" y="1.5" width="417" height="169" rx="18"/>
     </clipPath>
   </defs>
+  <style>
+    .bar-sheen {
+      animation: barShimmer 5.5s ease-in-out -3.9s infinite;
+    }
+    .emblem-icon { transform-box: fill-box; transform-origin: center; animation: starGlow 3.2s ease-in-out infinite; }
+    @keyframes starGlow { 0%, 100% { transform: scale(1) rotate(0deg); opacity: 0.92; } 50% { transform: scale(1.12) rotate(16deg); opacity: 1; } }
+    @keyframes barShimmer {
+      0% { transform: translateX(-90px); opacity: 0; }
+      12% { opacity: 1; }
+      55% { transform: translateX(460px); opacity: 1; }
+      62%, 100% { transform: translateX(460px); opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .bar-sheen, .emblem-icon { animation: none; }
+      .bar-sheen { opacity: 0; }
+    }
+  </style>
   <g clip-path="url(#card-clip-critic-light)">
     <rect x="0" y="0" width="420" height="172" fill="url(#card-bg-critic-light)"/>
-    <!-- Subtle top pastel accent bar -->
+    <!-- Subtle top pastel accent bar with shimmering sweep -->
     <rect x="0" y="0" width="420" height="4.5" fill="#92C98A"/>
+    <rect class="bar-sheen" x="0" y="0" width="84" height="4.5" fill="url(#sheen-critic-light)"/>
     <!-- Soft emblem circle -->
     <circle cx="376" cy="48" r="24" fill="#EFF9ED" stroke="#C9E2C4" stroke-width="1.2"/>
-    <g transform="translate(376,48) scale(1.15)">
+    <g class="emblem-icon"><g transform="translate(376,48) scale(1.15)">
       <path d="M 0.0,-12.5 Q 3.2,-4.2 11.5,-1.0 Q 3.2,2.2 0.0,10.5 Q -3.2,2.2 -11.5,-1.0 Q -3.2,-4.2 0.0,-12.5 Z" fill="#F4C95D" opacity="1.0"/>
       <circle cx="0" cy="-1" r="3" fill="#FFFDF9"/>
       <circle cx="9.5" cy="-9" r="2.1" fill="#F2A7B8"/>
       <circle cx="-9" cy="8.5" r="1.7" fill="#8AC0EA"/>
-    </g>
+    </g></g>
 
     <!-- Repo title & subtitle -->
     <text x="24" y="42" font-family="'Trebuchet MS', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700" fill="#3A2D28">Brutal Honesty Critic</text>
