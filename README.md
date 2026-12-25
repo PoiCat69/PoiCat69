@@ -68,6 +68,14 @@
 
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg" />
+    <img src="assets/contributions-light.svg" alt="Usagi eating PoiCat69 GitHub contributions" width="100%" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
     <img src="assets/divider-light.svg" alt="" width="100%" />
