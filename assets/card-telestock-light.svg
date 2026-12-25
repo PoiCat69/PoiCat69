@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 172" width="420" height="172" role="img" aria-label="TeleStock project card">
+  <defs>
+    <linearGradient id="card-bg-telestock-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#FAF7F2"/>
+    </linearGradient>
+    <clipPath id="card-clip-telestock-light">
+      <rect x="1.5" y="1.5" width="417" height="169" rx="18"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#card-clip-telestock-light)">
+    <rect x="0" y="0" width="420" height="172" fill="url(#card-bg-telestock-light)"/>
+    <!-- Subtle top pastel accent bar -->
+    <rect x="0" y="0" width="420" height="4.5" fill="#7CB4E3"/>
+    <!-- Soft emblem circle -->
+    <circle cx="376" cy="48" r="24" fill="#EDF6FF" stroke="#C9E0F6" stroke-width="1.2"/>
+    <g transform="translate(376,48) scale(1.0)">
+      <path d="M -10.5,-5 L -11,-13.5 L -4,-9 Z" fill="#74AFDF" stroke="#3E302C" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M 10.5,-5 L 11,-13.5 L 4,-9 Z" fill="#74AFDF" stroke="#3E302C" stroke-width="1.8" stroke-linejoin="round"/>
+      <ellipse cx="0" cy="0" rx="12.5" ry="10.8" fill="#FFFDF9" stroke="#3E302C" stroke-width="1.8"/>
+      <path d="M -11.8,-3 C -10,-9 -5,-11 0,-11 C 5,-11 10,-9 11.8,-3 C 7,-4 3,-6 0,-7.5 C -3,-6 -7,-4 -11.8,-3 Z"
+            fill="#74AFDF" stroke="#3E302C" stroke-width="1.3" stroke-linejoin="round"/>
+      <ellipse cx="-6.6" cy="2.8" rx="2.4" ry="1.4" fill="#F7AFC0" opacity="0.85"/>
+      <ellipse cx="6.6" cy="2.8" rx="2.4" ry="1.4" fill="#F7AFC0" opacity="0.85"/>
+      <circle cx="-4.4" cy="-0.4" r="1.45" fill="#3A2B26"/>
+      <circle cx="4.4" cy="-0.4" r="1.45" fill="#3A2B26"/>
+      <path d="M -2.5,2.8 Q -1.2,4.6 0,2.9 Q 1.2,4.6 2.5,2.8" fill="none" stroke="#3E302C" stroke-width="1.25" stroke-linecap="round"/>
+    </g>
+
+    <!-- Repo title & subtitle -->
+    <text x="24" y="42" font-family="'Trebuchet MS', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700" fill="#3A2D28">TeleStock</text>
+    <text x="24" y="61" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="500" fill="#7A6A62">TPM_BE_MiniProject2_eriko_BE3</text>
+
+    <!-- Concise 2-line description -->
+    <text x="24" y="88" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.2" fill="#6D5C54">Client-server TV warehouse inventory system with</text>
+    <text x="24" y="107" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.2" fill="#6D5C54">relational stock tracking, filters, and DB seeding.</text>
+
+    <!-- Tech pills -->
+    <rect x="24" y="126" width="83" height="24" rx="12.0" fill="#EDF6FF" stroke="#C9E0F6" stroke-width="1.2"/>
+  <text x="65.5" y="142.1" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3A6B99">Express.js</text><rect x="115" y="126" width="62" height="24" rx="12.0" fill="#EDF6FF" stroke="#C9E0F6" stroke-width="1.2"/>
+  <text x="146.0" y="142.1" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3A6B99">MySQL</text><rect x="185" y="126" width="63" height="24" rx="12.0" fill="#EDF6FF" stroke="#C9E0F6" stroke-width="1.2"/>
+  <text x="216.5" y="142.1" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3A6B99">Prisma</text><rect x="256" y="126" width="87" height="24" rx="12.0" fill="#EDF6FF" stroke="#C9E0F6" stroke-width="1.2"/>
+  <text x="299.5" y="142.1" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#3A6B99">JavaScript</text>
+  </g>
+  <rect x="1.5" y="1.5" width="417" height="169" rx="18" fill="none" stroke="#E9DDD0" stroke-width="1.5"/>
+</svg>

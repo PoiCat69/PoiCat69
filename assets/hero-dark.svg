@@ -1,0 +1,372 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 320" width="1000" height="320" role="img" aria-label="PoiCat69 GitHub Profile Banner featuring Chiikawa, Hachiware, and Usagi">
+  <defs>
+    <linearGradient id="hero-bg-dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#151926"/>
+      <stop offset="56%" stop-color="#1B2032"/>
+      <stop offset="100%" stop-color="#23253C"/>
+    </linearGradient>
+    <radialGradient id="trio-glow-dark" cx="50%" cy="55%" r="50%">
+      <stop offset="0%" stop-color="#FFF2D6" stop-opacity="0.14"/>
+      <stop offset="60%" stop-color="#DCE8FF" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#1B2032" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="deco-pink-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#32232D" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#32232D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="deco-sky-dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1E2B3D" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#1E2B3D" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="hero-frame-dark">
+      <rect x="2" y="2" width="996" height="316" rx="24"/>
+    </clipPath>
+    <clipPath id="hachi-clip-dark">
+      <path d="M -36,-63 C -42,-82 -39,-95 -31,-95 C -24,-95 -16,-84 -12,-76 Z"/>
+      <path d="M 36,-63 C 42,-82 39,-95 31,-95 C 24,-95 16,-84 12,-76 Z"/>
+      <path d="M -22,-6 C -32,-6 -37,-15 -36,-28 C -43,-31 -46,-41 -43,-53 C -40,-66 -31,-77 -17,-81 C -6,-84 6,-84 17,-81 C 31,-77 40,-66 43,-53 C 46,-41 43,-31 36,-28 C 37,-15 32,-6 22,-6 Z"/>
+    </clipPath>
+  </defs>
+  <style>
+    .bob-chi {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+      animation: bobChi 3.6s ease-in-out infinite;
+    }
+    .bob-hachi {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+      animation: bobHachi 3.9s ease-in-out -0.9s infinite;
+    }
+    .bob-usagi {
+      transform-box: fill-box;
+      transform-origin: center bottom;
+      animation: bobUsagi 2.9s ease-in-out -1.5s infinite;
+    }
+    .wave-arm {
+      transform-box: fill-box;
+      transform-origin: 90% 80%;
+      animation: waveArm 2.2s ease-in-out infinite;
+    }
+    .twinkle-1 {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: twinkle 3.2s ease-in-out infinite;
+    }
+    .twinkle-2 {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: twinkle 3.8s ease-in-out -1.2s infinite;
+    }
+    .twinkle-3 {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: twinkle 2.8s ease-in-out -0.7s infinite;
+    }
+    .cloud-a {
+      animation: driftA 11s ease-in-out infinite;
+    }
+    .cloud-b {
+      animation: driftB 14s ease-in-out infinite;
+    }
+    @keyframes bobChi {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4.5px); }
+    }
+    @keyframes bobHachi {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-3.5px); }
+    }
+    @keyframes bobUsagi {
+      0%, 100% { transform: translateY(0px); }
+      45% { transform: translateY(-7px); }
+      55% { transform: translateY(-6.2px); }
+    }
+    @keyframes waveArm {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(-10deg); }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.92; transform: scale(1); }
+      50% { opacity: 0.36; transform: scale(0.8); }
+    }
+    @keyframes driftA {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(10px); }
+    }
+    @keyframes driftB {
+      0%, 100% { transform: translateX(0px); }
+      50% { transform: translateX(-8px); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .bob-chi, .bob-hachi, .bob-usagi, .wave-arm, .twinkle-1, .twinkle-2, .twinkle-3, .cloud-a, .cloud-b {
+        animation: none;
+      }
+    }
+  </style>
+
+  <!-- Card background clipped -->
+  <g clip-path="url(#hero-frame-dark)">
+    <rect x="0" y="0" width="1000" height="320" fill="url(#hero-bg-dark)"/>
+
+    <!-- Subtle decorative radial blooms -->
+    <circle cx="110" cy="48" r="150" fill="url(#deco-pink-dark)"/>
+    <circle cx="420" cy="285" r="155" fill="url(#deco-sky-dark)"/>
+
+    
+        <!-- Soft crescent moon -->
+        <g transform="translate(920,66)">
+          <circle cx="0" cy="0" r="24" fill="#FCE8A6" opacity="0.16"/>
+          <path d="M 4,-16 A 16,16 0 1,0 16,9 A 12.5,12.5 0 1,1 4,-16 Z" fill="#FCE8A6"/>
+        </g>
+        <!-- Twinkling twilight stars -->
+        <path class="twinkle-1" d="M 580.0,63.5 Q 582.4,69.6 588.5,72.0 Q 582.4,74.4 580.0,80.5 Q 577.6,74.4 571.5,72.0 Q 577.6,69.6 580.0,63.5 Z" fill="#FCE8A6" opacity="0.9"/>
+        <path class="twinkle-2" d="M 738.0,38.5 Q 740.7,45.3 747.5,48.0 Q 740.7,50.7 738.0,57.5 Q 735.3,50.7 728.5,48.0 Q 735.3,45.3 738.0,38.5 Z" fill="#F9C6D0" opacity="0.85"/>
+        <path class="twinkle-3" d="M 838.0,69.5 Q 839.8,74.2 844.5,76.0 Q 839.8,77.8 838.0,82.5 Q 836.2,77.8 831.5,76.0 Q 836.2,74.2 838.0,69.5 Z" fill="#A9D3F6" opacity="0.9"/>
+        <path class="twinkle-2" d="M 645.0,113.0 Q 646.4,116.6 650.0,118.0 Q 646.4,119.4 645.0,123.0 Q 643.6,119.4 640.0,118.0 Q 643.6,116.6 645.0,113.0 Z" fill="#A9D3F6" opacity="0.75"/>
+        <path class="twinkle-3" d="M 490.0,50.0 Q 491.7,54.3 496.0,56.0 Q 491.7,57.7 490.0,62.0 Q 488.3,57.7 484.0,56.0 Q 488.3,54.3 490.0,50.0 Z" fill="#FCE8A6" opacity="0.7"/>
+        <path class="twinkle-1" d="M 532.0,97.8 Q 533.2,100.8 536.2,102.0 Q 533.2,103.2 532.0,106.2 Q 530.8,103.2 527.8,102.0 Q 530.8,100.8 532.0,97.8 Z" fill="#F9C6D0" opacity="0.65"/>
+        <circle cx="445" cy="40" r="2" fill="#FFFFFF" opacity="0.5"/>
+        <circle cx="696" cy="86" r="1.8" fill="#FFFFFF" opacity="0.55"/>
+        <circle cx="792" cy="42" r="2.2" fill="#FCE8A6" opacity="0.65"/>
+        <circle cx="958" cy="116" r="1.9" fill="#FFFFFF" opacity="0.5"/>
+        <circle cx="566" cy="154" r="1.6" fill="#A9D3F6" opacity="0.5"/>
+        <!-- Soft lantern glow behind the trio -->
+        <ellipse cx="772" cy="212" rx="225" ry="125" fill="url(#trio-glow-dark)"/>
+        
+
+    <!-- Layered pastel meadow hills -->
+    <path d="M 0,256 Q 190,224 410,248 Q 620,272 820,236 Q 925,219 1000,234 L 1000,320 L 0,320 Z"
+          fill="#1C2933"/>
+    <path d="M 0,278 Q 220,250 470,274 Q 710,295 1000,252 L 1000,320 L 0,320 Z"
+          fill="#22343B" stroke="#2D434B" stroke-width="1.2"/>
+
+    <!-- Small meadow flowers -->
+    <circle cx="582.0" cy="271.4" r="3.3" fill="#F4B4C3"/>
+    <circle cx="586.4" cy="274.6" r="3.3" fill="#F4B4C3"/>
+    <circle cx="584.8" cy="279.9" r="3.3" fill="#F4B4C3"/>
+    <circle cx="579.2" cy="279.9" r="3.3" fill="#F4B4C3"/>
+    <circle cx="577.6" cy="274.6" r="3.3" fill="#F4B4C3"/>
+    <circle cx="582.0" cy="276.0" r="2.3" fill="#F0C869"/>
+    <circle cx="711.0" cy="282.1" r="2.8" fill="#D6E6F5"/>
+    <circle cx="714.7" cy="284.8" r="2.8" fill="#D6E6F5"/>
+    <circle cx="713.3" cy="289.3" r="2.8" fill="#D6E6F5"/>
+    <circle cx="708.7" cy="289.3" r="2.8" fill="#D6E6F5"/>
+    <circle cx="707.3" cy="284.8" r="2.8" fill="#D6E6F5"/>
+    <circle cx="711.0" cy="286.0" r="2.0" fill="#F0C869"/>
+    <circle cx="839.0" cy="278.8" r="3.1" fill="#F8E097"/>
+    <circle cx="843.1" cy="281.7" r="3.1" fill="#F8E097"/>
+    <circle cx="841.5" cy="286.6" r="3.1" fill="#F8E097"/>
+    <circle cx="836.5" cy="286.6" r="3.1" fill="#F8E097"/>
+    <circle cx="834.9" cy="281.7" r="3.1" fill="#F8E097"/>
+    <circle cx="839.0" cy="283.0" r="2.1" fill="#F0C869"/>
+    <circle cx="955.0" cy="265.6" r="3.2" fill="#F4B4C3"/>
+    <circle cx="959.2" cy="268.7" r="3.2" fill="#F4B4C3"/>
+    <circle cx="957.6" cy="273.7" r="3.2" fill="#F4B4C3"/>
+    <circle cx="952.4" cy="273.7" r="3.2" fill="#F4B4C3"/>
+    <circle cx="950.8" cy="268.7" r="3.2" fill="#F4B4C3"/>
+    <circle cx="955.0" cy="270.0" r="2.2" fill="#F0C869"/>
+    <circle cx="496.0" cy="280.4" r="2.6" fill="#F8E097"/>
+    <circle cx="499.5" cy="282.9" r="2.6" fill="#F8E097"/>
+    <circle cx="498.2" cy="287.0" r="2.6" fill="#F8E097"/>
+    <circle cx="493.8" cy="287.0" r="2.6" fill="#F8E097"/>
+    <circle cx="492.5" cy="282.9" r="2.6" fill="#F8E097"/>
+    <circle cx="496.0" cy="284.0" r="1.8" fill="#F0C869"/>
+    <circle cx="396.0" cy="286.6" r="2.4" fill="#D6E6F5"/>
+    <circle cx="399.3" cy="289.0" r="2.4" fill="#D6E6F5"/>
+    <circle cx="398.0" cy="292.9" r="2.4" fill="#D6E6F5"/>
+    <circle cx="394.0" cy="292.9" r="2.4" fill="#D6E6F5"/>
+    <circle cx="392.7" cy="289.0" r="2.4" fill="#D6E6F5"/>
+    <circle cx="396.0" cy="290.0" r="1.7" fill="#F0C869"/>
+
+    <!-- Left column typography -->
+    <g>
+      <rect x="52" y="64" width="159" height="28" rx="14"
+            fill="#23283D" stroke="#37405E" stroke-width="1.3"/>
+      <circle cx="68" cy="78" r="4" fill="#F7B5C4"/>
+      <text x="136.5" y="82.2" text-anchor="middle"
+            font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="12" font-weight="600" fill="#C2BAC0">PoiCat69  /  GitHub</text>
+
+      <text x="52" y="142" font-family="'Trebuchet MS', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="46" font-weight="800"
+            letter-spacing="-0.6" fill="#F5F0E8">Hey, I'm PoiCat</text>
+
+      <text x="52" y="176" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="400"
+            fill="#C2BAC0">Building web apps, backend systems, and</text>
+      <text x="52" y="198" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16.5" font-weight="400"
+            fill="#C2BAC0">practical skills for AI coding agents.</text>
+
+      <rect x="52" y="214" width="172" height="30" rx="15.0" fill="#1E2B3D" stroke="#334C6B" stroke-width="1.2"/>
+  <circle cx="64" cy="229.0" r="3.2" fill="#7CB4E3"/>
+  <text x="144.0" y="233.1" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#B9DCFA">Full-Stack &amp; Backend</text><rect x="234" y="214" width="137" height="30" rx="15.0" fill="#302B1D" stroke="#574B2D" stroke-width="1.2"/>
+  <circle cx="246" cy="229.0" r="3.2" fill="#EAC45C"/>
+  <text x="308.5" y="233.1" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FCE8A6">AI Agent Tooling</text><rect x="381" y="214" width="88" height="30" rx="15.0" fill="#32232D" stroke="#57394A" stroke-width="1.2"/>
+  <circle cx="393" cy="229.0" r="3.2" fill="#F2A5B7"/>
+  <text x="431.0" y="233.1" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#FBCAD5">UI Craft</text>
+
+      <text x="54" y="268" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500"
+            fill="#9E9AA8">Farrel  ·  JavaScript, TypeScript, Python &amp; C++</text>
+    </g>
+
+    <!-- Chiikawa Trio on the meadow -->
+    <g transform="translate(648,267)">
+      <ellipse cx="0" cy="3" rx="34" ry="7" fill="#0B0E17" opacity="0.52"/>
+      <g class="bob-hachi">
+        <!-- Waving left arm -->
+        <g class="wave-arm">
+          <path d="M -32,-31 C -46,-35 -53,-46 -49,-54 C -45,-60 -37,-55 -35,-45"
+                fill="#FFFDF7" stroke="#382B27" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <!-- Tiny motion arc near waving paw -->
+        <path d="M -56,-56 Q -59,-49 -55,-43" fill="none" stroke="#74B0E3" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+        <!-- Right relaxed arm -->
+        <path d="M 32,-30 C 44,-28 47,-18 40,-12 C 35,-9 30,-12 28,-19"
+              fill="#FFFDF7" stroke="#382B27" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Base ears (outlined) -->
+        <path d="M -36,-63 C -42,-82 -39,-95 -31,-95 C -24,-95 -16,-84 -12,-76 Z" fill="#FFFDF7" stroke="#382B27" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M 36,-63 C 42,-82 39,-95 31,-95 C 24,-95 16,-84 12,-76 Z" fill="#FFFDF7" stroke="#382B27" stroke-width="3" stroke-linejoin="round"/>
+        <!-- Base head+body -->
+        <path d="M -22,-6 C -32,-6 -37,-15 -36,-28 C -43,-31 -46,-41 -43,-53 C -40,-66 -31,-77 -17,-81 C -6,-84 6,-84 17,-81 C 31,-77 40,-66 43,-53 C 46,-41 43,-31 36,-28 C 37,-15 32,-6 22,-6 L 19,0 C 16,2 8,2 6,-2 C 2,-1 -2,-1 -6,-2 C -8,2 -16,2 -19,0 Z" fill="#FFFDF7" stroke="#382B27" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Clipped sky-blue Hachiware split bangs -->
+        <g clip-path="url(#hachi-clip-dark)">
+          <path d="M -50,-105 L 50,-105 L 50,-50 C 42,-51 35,-54 27,-59 C 18,-64 8,-70 0,-73 C -8,-70 -18,-64 -27,-59 C -35,-54 -42,-51 -50,-50 Z"
+                fill="#74B0E3"/>
+          <!-- Soft highlight band across bangs -->
+          <path d="M -29,-74 C -18,-80 -8,-83 0,-83 C 8,-83 18,-80 29,-74"
+                fill="none" stroke="#99C9EE" stroke-width="4" stroke-linecap="round" opacity="0.45"/>
+        </g>
+        <!-- Re-stroke outer contours cleanly over blue cap -->
+        <path d="M -36,-63 C -42,-82 -39,-95 -31,-95 C -24,-95 -16,-84 -12,-76 Z" fill="none" stroke="#382B27" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M 36,-63 C 42,-82 39,-95 31,-95 C 24,-95 16,-84 12,-76 Z" fill="none" stroke="#382B27" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M -22,-6 C -32,-6 -37,-15 -36,-28 C -43,-31 -46,-41 -43,-53 C -40,-66 -31,-77 -17,-81 C -6,-84 6,-84 17,-81 C 31,-77 40,-66 43,-53 C 46,-41 43,-31 36,-28 C 37,-15 32,-6 22,-6 L 19,0 C 16,2 8,2 6,-2 C 2,-1 -2,-1 -6,-2 C -8,2 -16,2 -19,0 Z" fill="none" stroke="#382B27" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Erase inner ear seam cleanly inside bangs -->
+        <path d="M -31,-67 C -25,-72 -18,-75 -13,-76" fill="none" stroke="#74B0E3" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M 31,-67 C 25,-72 18,-75 13,-76" fill="none" stroke="#74B0E3" stroke-width="4.5" stroke-linecap="round"/>
+        <!-- Bangs inner soft parting line -->
+        <path d="M -42,-52 C -34,-54 -27,-58 -19,-63 C -11,-68 -4,-71 0,-73 C 4,-71 11,-68 19,-63 C 27,-58 34,-54 42,-52"
+              fill="none" stroke="#382B27" stroke-width="2.1" stroke-linecap="round" opacity="0.9"/>
+        <!-- Little cute inner tail peek? Not needed, front view -->
+        <!-- Blush cheeks -->
+        <ellipse cx="-22" cy="-39" rx="7.5" ry="4.5" fill="#F7B0C0" opacity="0.82"/>
+        <ellipse cx="22" cy="-39" rx="7.5" ry="4.5" fill="#F7B0C0" opacity="0.82"/>
+        <line x1="-25" y1="-37" x2="-23" y2="-41" stroke="#E5899E" stroke-width="1.1" stroke-linecap="round" opacity="0.55"/>
+        <line x1="-21" y1="-37" x2="-19" y2="-41" stroke="#E5899E" stroke-width="1.1" stroke-linecap="round" opacity="0.55"/>
+        <line x1="19" y1="-37" x2="21" y2="-41" stroke="#E5899E" stroke-width="1.1" stroke-linecap="round" opacity="0.55"/>
+        <line x1="23" y1="-37" x2="25" y2="-41" stroke="#E5899E" stroke-width="1.1" stroke-linecap="round" opacity="0.55"/>
+        <!-- Eyes -->
+        <ellipse cx="-14.5" cy="-47.5" rx="4.9" ry="5.5" fill="#382924"/>
+        <circle cx="-16" cy="-49.7" r="1.95" fill="#FFFFFF"/>
+        <circle cx="-13" cy="-45.2" r="0.85" fill="#FFFFFF" opacity="0.9"/>
+        <ellipse cx="14.5" cy="-47.5" rx="4.9" ry="5.5" fill="#382924"/>
+        <circle cx="13" cy="-49.7" r="1.95" fill="#FFFFFF"/>
+        <circle cx="16" cy="-45.2" r="0.85" fill="#FFFFFF" opacity="0.9"/>
+        <!-- Happy eyebrows -->
+        <path d="M -18,-56.5 Q -14.5,-59 -11,-57" fill="none" stroke="#382B27" stroke-width="1.9" stroke-linecap="round"/>
+        <path d="M 11,-57 Q 14.5,-59 18,-56.5" fill="none" stroke="#382B27" stroke-width="1.9" stroke-linecap="round"/>
+        <!-- Iconic w cat smile -->
+        <path d="M -7,-38.5 Q -3.5,-33.5 0,-38 Q 3.5,-33.5 7,-38.5"
+              fill="none" stroke="#382B27" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Tiny leg divider line -->
+        <path d="M 0,-7 L 0,-2.5" stroke="#382B27" stroke-width="2.4" stroke-linecap="round"/>
+      </g>
+    </g>
+    <g transform="translate(896,264)">
+      <ellipse cx="0" cy="3" rx="34" ry="7" fill="#0B0E17" opacity="0.52"/>
+      <g class="bob-usagi">
+        <!-- Both arms raised playfully! -->
+        <path d="M -30,-32 C -45,-38 -52,-50 -46,-57 C -41,-62 -34,-56 -32,-45"
+              fill="#FCE9A4" stroke="#382B27" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M 30,-32 C 45,-38 52,-50 46,-57 C 41,-62 34,-56 32,-45"
+              fill="#FCE9A4" stroke="#382B27" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Tall upright bunny ears with slight playful tilt -->
+        <g transform="translate(-15,-78) rotate(-8)">
+          <ellipse cx="0" cy="-24" rx="10.5" ry="30" fill="#FCE9A4" stroke="#382B27" stroke-width="3"/>
+          <ellipse cx="0" cy="-24" rx="5.2" ry="20" fill="#F7BDC9" opacity="0.88"/>
+        </g>
+        <g transform="translate(15,-78) rotate(10)">
+          <ellipse cx="0" cy="-25" rx="10.5" ry="31" fill="#FCE9A4" stroke="#382B27" stroke-width="3"/>
+          <ellipse cx="0" cy="-25" rx="5.2" ry="21" fill="#F7BDC9" opacity="0.88"/>
+        </g>
+        <!-- Main butter-yellow mochi head+body -->
+        <path d="M -21,-6 C -31,-6 -36,-15 -35,-28 C -42,-31 -45,-41 -42,-53 C -39,-66 -30,-77 -16,-81 C -5,-84 5,-84 16,-81 C 30,-77 39,-66 42,-53 C 45,-41 42,-31 35,-28 C 36,-15 31,-6 21,-6 L 18,0 C 15,2 8,2 5.5,-2 C 2,-1 -2,-1 -5.5,-2 C -8,2 -15,2 -18,0 Z" fill="#FCE9A4" stroke="#382B27" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Blend ear bases smoothly -->
+        <ellipse cx="-14" cy="-76" rx="9" ry="7" fill="#FCE9A4"/>
+        <ellipse cx="14" cy="-76" rx="9" ry="7" fill="#FCE9A4"/>
+        <!-- Cheerful energy spark ticks near ears -->
+        <path d="M 32,-124 L 38,-129 M 36,-116 L 43,-117" stroke="#FCE8A6" stroke-width="2.4" stroke-linecap="round"/>
+        <!-- Blush cheeks -->
+        <ellipse cx="-22" cy="-39" rx="7.6" ry="4.6" fill="#F7B0C0" opacity="0.85"/>
+        <ellipse cx="22" cy="-39" rx="7.6" ry="4.6" fill="#F7B0C0" opacity="0.85"/>
+        <!-- Eyes -->
+        <ellipse cx="-14.5" cy="-48" rx="4.9" ry="5.5" fill="#382924"/>
+        <circle cx="-16" cy="-50.2" r="1.95" fill="#FFFFFF"/>
+        <circle cx="-13" cy="-45.6" r="0.85" fill="#FFFFFF" opacity="0.9"/>
+        <ellipse cx="14.5" cy="-48" rx="4.9" ry="5.5" fill="#382924"/>
+        <circle cx="13" cy="-50.2" r="1.95" fill="#FFFFFF"/>
+        <circle cx="16" cy="-45.6" r="0.85" fill="#FFFFFF" opacity="0.9"/>
+        <!-- Playful confident Usagi eyebrows -->
+        <path d="M -20,-59 L -11,-57" fill="none" stroke="#382B27" stroke-width="2.1" stroke-linecap="round"/>
+        <path d="M 11,-57 L 20,-59" fill="none" stroke="#382B27" stroke-width="2.1" stroke-linecap="round"/>
+        <!-- Happy open smile (Yaha!) -->
+        <path d="M -5.8,-37.8 C -5.8,-29.8 5.8,-29.8 5.8,-37.8 Z" fill="#EE90A3" stroke="#382B27" stroke-width="1.9" stroke-linejoin="round"/>
+        <path d="M -8.4,-39.5 Q -4.2,-34.6 0,-38.8 Q 4.2,-34.6 8.4,-39.5"
+              fill="#FCE9A4" stroke="#382B27" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Leg divider -->
+        <path d="M 0,-7 L 0,-2.5" stroke="#382B27" stroke-width="2.4" stroke-linecap="round"/>
+      </g>
+    </g>
+    <g transform="translate(772,274)">
+      <ellipse cx="0" cy="3.5" rx="39" ry="7.8" fill="#0B0E17" opacity="0.52"/>
+      <g class="bob-chi">
+        <!-- Iconic pastel-pink sasumata held gently -->
+        <g transform="translate(36,-25) rotate(22)">
+          <!-- Staff handle -->
+          <rect x="-3.4" y="-56" width="6.8" height="72" rx="3.4" fill="#F5A6B9" stroke="#382B27" stroke-width="2.4"/>
+          <!-- Collar band -->
+          <rect x="-5.5" y="-58" width="11" height="5.5" rx="2.5" fill="#FDE8EE" stroke="#382B27" stroke-width="2.1"/>
+          <!-- Two-pronged rounded fork head -->
+          <path d="M -12,-76 C -14,-63 -7,-56 0,-56 C 7,-56 14,-63 12,-76 C 12,-79 8,-80 7.5,-75 C 7,-67 4,-62 0,-62 C -4,-62 -7,-67 -7.5,-75 C -8,-80 -12,-79 -12,-76 Z"
+                fill="#E5F0F9" stroke="#382B27" stroke-width="2.3" stroke-linejoin="round"/>
+        </g>
+        <!-- Left stubby arm -->
+        <path d="M -35,-33 C -48,-31 -51,-20 -44,-13 C -39,-9 -33,-12 -30,-20"
+              fill="#FFFDF7" stroke="#382B27" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Round hamster/bear ears -->
+        <circle cx="-28" cy="-84" r="12.5" fill="#FFFDF7" stroke="#382B27" stroke-width="3.1"/>
+        <circle cx="28" cy="-84" r="12.5" fill="#FFFDF7" stroke="#382B27" stroke-width="3.1"/>
+        <!-- Main plump mochi head+body -->
+        <path d="M -24,-6 C -36,-6 -41,-16 -40,-30 C -47,-34 -50,-45 -47,-58 C -44,-73 -33,-85 -18,-89 C -6,-92 6,-92 18,-89 C 33,-85 44,-73 47,-58 C 50,-45 47,-34 40,-30 C 41,-16 36,-6 24,-6 L 21,0 C 17,2.5 9,2.5 6,-2 C 2,-1 -2,-1 -6,-2 C -9,2.5 -17,2.5 -21,0 Z" fill="#FFFDF7" stroke="#382B27" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Smoothly blend inner ear seams -->
+        <circle cx="-25" cy="-78" r="11" fill="#FFFDF7"/>
+        <circle cx="25" cy="-78" r="11" fill="#FFFDF7"/>
+        <!-- Right arm holding sasumata -->
+        <path d="M 33,-30 C 44,-31 48,-24 44,-17 C 41,-12 34,-13 30,-20"
+              fill="#FFFDF7" stroke="#382B27" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Gentle blush cheeks -->
+        <ellipse cx="-24" cy="-42" rx="8.5" ry="5" fill="#F7B0C0" opacity="0.88"/>
+        <ellipse cx="24" cy="-42" rx="8.5" ry="5" fill="#F7B0C0" opacity="0.88"/>
+        <line x1="-27.5" y1="-40" x2="-25.5" y2="-44.2" stroke="#E5899E" stroke-width="1.2" stroke-linecap="round" opacity="0.58"/>
+        <line x1="-23" y1="-40" x2="-21" y2="-44.2" stroke="#E5899E" stroke-width="1.2" stroke-linecap="round" opacity="0.58"/>
+        <line x1="21" y1="-40" x2="23" y2="-44.2" stroke="#E5899E" stroke-width="1.2" stroke-linecap="round" opacity="0.58"/>
+        <line x1="25.5" y1="-40" x2="27.5" y2="-44.2" stroke="#E5899E" stroke-width="1.2" stroke-linecap="round" opacity="0.58"/>
+        <!-- Shiny round eyes -->
+        <ellipse cx="-16" cy="-51.5" rx="5.4" ry="6.1" fill="#382924"/>
+        <circle cx="-17.7" cy="-53.9" r="2.2" fill="#FFFFFF"/>
+        <circle cx="-14.3" cy="-48.9" r="0.95" fill="#FFFFFF" opacity="0.9"/>
+        <ellipse cx="16" cy="-51.5" rx="5.4" ry="6.1" fill="#382924"/>
+        <circle cx="14.3" cy="-53.9" r="2.2" fill="#FFFFFF"/>
+        <circle cx="17.7" cy="-48.9" r="0.95" fill="#FFFFFF" opacity="0.9"/>
+        <!-- Soft earnest Chiikawa eyebrows -->
+        <path d="M -21,-61 Q -16.5,-63 -12,-62" fill="none" stroke="#382B27" stroke-width="2" stroke-linecap="round"/>
+        <path d="M 12,-62 Q 16.5,-63 21,-61" fill="none" stroke="#382B27" stroke-width="2" stroke-linecap="round"/>
+        <!-- Tiny gentle w mouth -->
+        <path d="M -6.8,-42.5 Q -3.4,-37.5 0,-42 Q 3.4,-37.5 6.8,-42.5"
+              fill="none" stroke="#382B27" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Leg divider -->
+        <path d="M 0,-7.5 L 0,-2.5" stroke="#382B27" stroke-width="2.5" stroke-linecap="round"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="2" y="2" width="996" height="316" rx="24" fill="none" stroke="#30374F" stroke-width="1.8"/>
+</svg>

@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 116" width="1000" height="116" role="img" aria-label="Footer wave with peeking Chiikawa trio">
+  <defs>
+    <clipPath id="footer-clip-dark">
+      <rect x="1.5" y="1.5" width="997" height="113" rx="20"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#footer-clip-dark)">
+    <!-- Background back wave -->
+    <path d="M 0,48 Q 220,16 500,40 Q 780,64 1000,28 L 1000,116 L 0,116 Z"
+          fill="#1C2933"/>
+
+    <!-- Tiny peeking trio along the wave crest -->
+    <!-- Hachiware peeking (left) -->
+    <g transform="translate(152,38)">
+      <path d="M -13,0 C -17,-14 -14,-21 -9,-21 C -5,-21 -1,-14 0,-10 C 1,-14 5,-21 9,-21 C 14,-21 17,-14 13,0"
+            fill="#74B0E3" stroke="#382B27" stroke-width="2.2" stroke-linejoin="round"/>
+      <ellipse cx="0" cy="-1" rx="14" ry="12" fill="#FFFDF7" stroke="#382B27" stroke-width="2.2"/>
+      <path d="M -13,-4 C -10,-11 -4,-13 0,-13 C 4,-13 10,-11 13,-4 C 8,-5 3,-7 0,-8.5 C -3,-7 -8,-5 -13,-4 Z"
+            fill="#74B0E3"/>
+      <ellipse cx="-7.5" cy="1.5" rx="2.6" ry="1.5" fill="#F7B0C0" opacity="0.85"/>
+      <ellipse cx="7.5" cy="1.5" rx="2.6" ry="1.5" fill="#F7B0C0" opacity="0.85"/>
+      <circle cx="-5" cy="-2" r="1.7" fill="#382924"/>
+      <circle cx="5" cy="-2" r="1.7" fill="#382924"/>
+    </g>
+
+    <!-- Chiikawa peeking (center-right) -->
+    <g transform="translate(822,49)">
+      <circle cx="-11" cy="-10" r="5" fill="#FFFDF7" stroke="#382B27" stroke-width="2.2"/>
+      <circle cx="11" cy="-10" r="5" fill="#FFFDF7" stroke="#382B27" stroke-width="2.2"/>
+      <ellipse cx="0" cy="0" rx="15.5" ry="13" fill="#FFFDF7" stroke="#382B27" stroke-width="2.2"/>
+      <circle cx="-8.5" cy="-7" r="4.5" fill="#FFFDF7"/>
+      <circle cx="8.5" cy="-7" r="4.5" fill="#FFFDF7"/>
+      <ellipse cx="-8" cy="2" rx="3" ry="1.8" fill="#F7B0C0" opacity="0.85"/>
+      <ellipse cx="8" cy="2" rx="3" ry="1.8" fill="#F7B0C0" opacity="0.85"/>
+      <circle cx="-5.5" cy="-2" r="1.8" fill="#382924"/>
+      <circle cx="5.5" cy="-2" r="1.8" fill="#382924"/>
+    </g>
+
+    <!-- Usagi peeking (right) -->
+    <g transform="translate(876,43)">
+      <ellipse cx="-5.5" cy="-18" rx="4.2" ry="11.5" transform="rotate(-7,-5.5,-18)" fill="#FCE9A4" stroke="#382B27" stroke-width="2.2"/>
+      <ellipse cx="5.5" cy="-18" rx="4.2" ry="11.5" transform="rotate(8,5.5,-18)" fill="#FCE9A4" stroke="#382B27" stroke-width="2.2"/>
+      <ellipse cx="-5.5" cy="-18" rx="1.9" ry="7" transform="rotate(-7,-5.5,-18)" fill="#F7BDC9"/>
+      <ellipse cx="5.5" cy="-18" rx="1.9" ry="7" transform="rotate(8,5.5,-18)" fill="#F7BDC9"/>
+      <ellipse cx="0" cy="0" rx="14" ry="12" fill="#FCE9A4" stroke="#382B27" stroke-width="2.2"/>
+      <ellipse cx="-7.5" cy="1.5" rx="2.6" ry="1.5" fill="#F7B0C0" opacity="0.85"/>
+      <ellipse cx="7.5" cy="1.5" rx="2.6" ry="1.5" fill="#F7B0C0" opacity="0.85"/>
+      <circle cx="-5" cy="-2" r="1.7" fill="#382924"/>
+      <circle cx="5" cy="-2" r="1.7" fill="#382924"/>
+    </g>
+
+    <!-- Foreground wave covering lower halves cleanly -->
+    <path d="M 0,56 Q 280,28 560,54 Q 800,74 1000,40 L 1000,116 L 0,116 Z"
+          fill="#22343B" stroke="#2D434B" stroke-width="1.2"/>
+
+    <!-- Tiny meadow flowers & sparkles -->
+    <circle cx="84.0" cy="74.4" r="2.6" fill="#F4B4C3"/>
+    <circle cx="87.5" cy="76.9" r="2.6" fill="#F4B4C3"/>
+    <circle cx="86.2" cy="81.0" r="2.6" fill="#F4B4C3"/>
+    <circle cx="81.8" cy="81.0" r="2.6" fill="#F4B4C3"/>
+    <circle cx="80.5" cy="76.9" r="2.6" fill="#F4B4C3"/>
+    <circle cx="84.0" cy="78.0" r="1.8" fill="#F0C869"/>
+    <circle cx="252.0" cy="80.8" r="2.3" fill="#F8E097"/>
+    <circle cx="255.1" cy="83.0" r="2.3" fill="#F8E097"/>
+    <circle cx="253.9" cy="86.7" r="2.3" fill="#F8E097"/>
+    <circle cx="250.1" cy="86.7" r="2.3" fill="#F8E097"/>
+    <circle cx="248.9" cy="83.0" r="2.3" fill="#F8E097"/>
+    <circle cx="252.0" cy="84.0" r="1.6" fill="#F0C869"/>
+    <circle cx="742.0" cy="82.6" r="2.4" fill="#D6E6F5"/>
+    <circle cx="745.3" cy="85.0" r="2.4" fill="#D6E6F5"/>
+    <circle cx="744.0" cy="88.9" r="2.4" fill="#D6E6F5"/>
+    <circle cx="740.0" cy="88.9" r="2.4" fill="#D6E6F5"/>
+    <circle cx="738.7" cy="85.0" r="2.4" fill="#D6E6F5"/>
+    <circle cx="742.0" cy="86.0" r="1.7" fill="#F0C869"/>
+    <circle cx="930.0" cy="70.3" r="2.7" fill="#F4B4C3"/>
+    <circle cx="933.6" cy="72.9" r="2.7" fill="#F4B4C3"/>
+    <circle cx="932.2" cy="77.1" r="2.7" fill="#F4B4C3"/>
+    <circle cx="927.8" cy="77.1" r="2.7" fill="#F4B4C3"/>
+    <circle cx="926.4" cy="72.9" r="2.7" fill="#F4B4C3"/>
+    <circle cx="930.0" cy="74.0" r="1.9" fill="#F0C869"/>
+    <path d="M 344.0,18.5 Q 345.5,22.5 349.5,24.0 Q 345.5,25.5 344.0,29.5 Q 342.5,25.5 338.5,24.0 Q 342.5,22.5 344.0,18.5 Z" fill="#FCE8A6" opacity="0.8"/>
+    <path d="M 664.0,20.0 Q 665.7,24.3 670.0,26.0 Q 665.7,27.7 664.0,32.0 Q 662.3,27.7 658.0,26.0 Q 662.3,24.3 664.0,20.0 Z" fill="#F9C6D0" opacity="0.8"/>
+    <path d="M 500.0,13.5 Q 501.3,16.7 504.5,18.0 Q 501.3,19.3 500.0,22.5 Q 498.7,19.3 495.5,18.0 Q 498.7,16.7 500.0,13.5 Z" fill="#A9D3F6" opacity="0.75"/>
+
+    <!-- Sign-off text -->
+    <text x="500" y="84" text-anchor="middle" font-family="'Trebuchet MS', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="16" font-weight="700"
+          fill="#F5F0E8">Thanks for stopping by  ·  PoiCat69</text>
+    <text x="500" y="102" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="500"
+          fill="#9E9AA8">Small steps, steady commits, good snacks.</text>
+  </g>
+</svg>

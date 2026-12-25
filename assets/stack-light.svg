@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 174" width="1000" height="174" role="img" aria-label="Tech stack and tools used by PoiCat69">
+  <defs>
+    <linearGradient id="stack-bg-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#FAF7F2"/>
+    </linearGradient>
+    <clipPath id="stack-clip-light">
+      <rect x="1.5" y="1.5" width="997" height="171" rx="20"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#stack-clip-light)">
+    <rect x="0" y="0" width="1000" height="174" fill="url(#stack-bg-light)"/>
+    <!-- Subtle decorative side accent -->
+    <rect x="0" y="0" width="6" height="174" fill="#92C98A" opacity="0.7"/>
+    <!-- Tiny sparkle accents in top-right -->
+    <path d="M 952.0,126.5 Q 954.1,131.9 959.5,134.0 Q 954.1,136.1 952.0,141.5 Q 949.9,136.1 944.5,134.0 Q 949.9,131.9 952.0,126.5 Z" fill="#F4C95D" opacity="0.8"/>
+    <path d="M 930.0,140.5 Q 931.3,143.7 934.5,145.0 Q 931.3,146.3 930.0,149.5 Q 928.7,146.3 925.5,145.0 Q 928.7,143.7 930.0,140.5 Z" fill="#F2A7B8" opacity="0.7"/>
+    <circle cx="40" cy="42" r="4" fill="#7CB4E3"/><text x="54" y="46.5" font-family="'Trebuchet MS', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#3A2D28">Languages</text><rect x="200" y="28.5" width="92" height="28" rx="14.0" fill="#EDF6FF" stroke="#C9E0F6" stroke-width="1.2"/>
+  <text x="246.0" y="46.6" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#3A6B99">JavaScript</text><rect x="302" y="28.5" width="92" height="28" rx="14.0" fill="#EDF6FF" stroke="#C9E0F6" stroke-width="1.2"/>
+  <text x="348.0" y="46.6" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#3A6B99">TypeScript</text><rect x="404" y="28.5" width="66" height="28" rx="14.0" fill="#EDF6FF" stroke="#C9E0F6" stroke-width="1.2"/>
+  <text x="437.0" y="46.6" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#3A6B99">Python</text><rect x="480" y="28.5" width="46" height="28" rx="14.0" fill="#EDF6FF" stroke="#C9E0F6" stroke-width="1.2"/>
+  <text x="503.0" y="46.6" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#3A6B99">C++</text><rect x="536" y="28.5" width="100" height="28" rx="14.0" fill="#EDF6FF" stroke="#C9E0F6" stroke-width="1.2"/>
+  <text x="586.0" y="46.6" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#3A6B99">HTML / CSS</text><rect x="646" y="28.5" width="48" height="28" rx="14.0" fill="#EDF6FF" stroke="#C9E0F6" stroke-width="1.2"/>
+  <text x="670.0" y="46.6" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#3A6B99">SQL</text><line x1="32" y1="67" x2="968" y2="67" stroke="#EFE5DA" stroke-width="1.2"/><circle cx="40" cy="92" r="4" fill="#F2A5B7"/><text x="54" y="96.5" font-family="'Trebuchet MS', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#3A2D28">Web &amp; Backend</text><rect x="200" y="78.5" width="59" height="28" rx="14.0" fill="#FFF0F4" stroke="#F5CFD8" stroke-width="1.2"/>
+  <text x="229.5" y="96.6" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#9E4F63">React</text><rect x="269" y="78.5" width="49" height="28" rx="14.0" fill="#FFF0F4" stroke="#F5CFD8" stroke-width="1.2"/>
+  <text x="293.5" y="96.6" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#9E4F63">Vite</text><rect x="328" y="78.5" width="105" height="28" rx="14.0" fill="#FFF0F4" stroke="#F5CFD8" stroke-width="1.2"/>
+  <text x="380.5" y="96.6" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#9E4F63">Tailwind CSS</text><rect x="443" y="78.5" width="67" height="28" rx="14.0" fill="#FFF0F4" stroke="#F5CFD8" stroke-width="1.2"/>
+  <text x="476.5" y="96.6" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#9E4F63">Node.js</text><rect x="520" y="78.5" width="88" height="28" rx="14.0" fill="#FFF0F4" stroke="#F5CFD8" stroke-width="1.2"/>
+  <text x="564.0" y="96.6" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#9E4F63">Express.js</text><rect x="618" y="78.5" width="99" height="28" rx="14.0" fill="#FFF0F4" stroke="#F5CFD8" stroke-width="1.2"/>
+  <text x="667.5" y="96.6" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#9E4F63">Prisma ORM</text><rect x="727" y="78.5" width="66" height="28" rx="14.0" fill="#FFF0F4" stroke="#F5CFD8" stroke-width="1.2"/>
+  <text x="760.0" y="96.6" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#9E4F63">MySQL</text><line x1="32" y1="117" x2="968" y2="117" stroke="#EFE5DA" stroke-width="1.2"/><circle cx="40" cy="142" r="4" fill="#EAC45C"/><text x="54" y="146.5" font-family="'Trebuchet MS', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14" font-weight="700" fill="#3A2D28">Workflow &amp; AI</text><rect x="200" y="128.5" width="42" height="28" rx="14.0" fill="#FFF8E1" stroke="#F1DFA6" stroke-width="1.2"/>
+  <text x="221.0" y="146.6" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#8B6924">Git</text><rect x="252" y="128.5" width="88" height="28" rx="14.0" fill="#FFF8E1" stroke="#F1DFA6" stroke-width="1.2"/>
+  <text x="296.0" y="146.6" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#8B6924">REST APIs</text><rect x="350" y="128.5" width="115" height="28" rx="14.0" fill="#FFF8E1" stroke="#F1DFA6" stroke-width="1.2"/>
+  <text x="407.5" y="146.6" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#8B6924">AI Agent Skills</text><rect x="475" y="128.5" width="86" height="28" rx="14.0" fill="#FFF8E1" stroke="#F1DFA6" stroke-width="1.2"/>
+  <text x="518.0" y="146.6" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#8B6924">Markdown</text>
+  </g>
+  <rect x="1.5" y="1.5" width="997" height="171" rx="20" fill="none" stroke="#E9DDD0" stroke-width="1.5"/>
+</svg>

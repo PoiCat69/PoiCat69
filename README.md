@@ -1,53 +1,89 @@
 <p align="center">
-  <img src="assets/rainforest.gif" alt="Animated ASCII art of a rainforest waterfall" width="800" />
-</p>
-
-```
-⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
-⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀⣿⣿⣿⣿⠀⣿⣿⣿⣿⣿⠀⠀⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
-⣿⣿⣿⣿⣿⣿⣤⠛⣿⣿⣿⣿⣿⠀⣤⠀⣿⣿⣿⣿⠀⣿⣿⣿⠛⠀⠀⠀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
-⣿⣿⣿⣿⣿⣿⣿⠀⣿⣿⣿⣿⠀⣿⠛⠀⣿⠀⣿⣿⠀⠛⠛⣤⣿⣿⣤⣿⣿⠛⠛⠛⣤⠀⣤⣿⣿⣿⣿⣿
-⣿⣿⣿⣿⣿⣿⣿⠀⣿⣿⣿⠀⣿⣿⣿⠛⣤⣿⣿⣿⣤⣤⣿⣿⠛⠀⠛⣤⣤⣤⣤⣿⠛⣤⣿⣿⣿⣿⣿⣿
-⣿⣿⣿⣿⣿⣿⣿⠀⣿⠛⠀⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠛⠛⣿⣿⣿⣿⠛⠛⠛⣿
-⠛⠛⠛⣿⣿⣿⣿⠀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠛⠛⣤⣿⣿
-⣿⣿⣤⠀⣤⣤⣤⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠛⠀⠀⠀⠛⠛⠛⠛
-⣿⣿⣿⣿⠀⠛⣿⣿⣿⠛⠛⠛⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠛⠛⠛⠛⣿⣿⣿⣿⠀⠀⠀⣤⣤⣿⣿⣿
-⣿⣿⣿⣿⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣿⣿⣿⣿
-⣿⣿⣿⣿⣿⣤⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣤⣤⣿⣿⣿⣿⣿⣿⣿
-⣿⣿⣿⣿⣿⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠛⣿⣿⣿⣿⣿⣿⣿⣿⣿
-⣿⣿⣿⣿⣿⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣤⣤⣤⣤⣤⣤⠀⠀⠀⠀⣤⣤⣤⣤⠀⣿⣿⣿⣿
-⣿⣿⣿⣿⣿⣿⠀⠀⠀⣤⣤⣤⣤⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀⣿⠛⣤⣿⣿⣿⣿
-⣿⣿⣿⣿⠛⣤⣿⣿⣿⣿⣿⣿⣿⣿⠛⠛⠛⠛⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠛⠛⠀⠀⠛⣿⣿⣿⣿⣿
-⣿⣿⣿⠀⠀⣿⣿⣿⣿⣿⣿⣿⣿⣤⣿⠛⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⠛⠛⠀⠀⠀⠀⠀⠀⣿⣿⣿⣿⣿⣿
-⣿⣿⣿⣿⣿⠀⠀⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠛⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⣿⣿⣿⣿⣿
-⣿⣿⣿⣿⣿⣤⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣤⣤⣤⣤⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿
-⣿⣿⣿⣿⣿⣿⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣤⣤⣤⣤⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
-⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀⠀⠀⠀⠀⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿
-```
-
-<p align="center">
-  <img src="assets/chiikawa.gif" alt="Chiikawa characters enjoying a snack" width="498" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
+    <img src="assets/hero-light.svg" alt="PoiCat69 GitHub profile banner featuring Chiikawa, Hachiware, and Usagi" width="100%" />
+  </picture>
 </p>
 
 <p align="center">
-  <strong>Hey, I'm PoiCat!</strong><br />
-  Welcome to my little corner of GitHub. Take a look around!
+  Hey, I'm <strong>PoiCat</strong> (Farrel) — exploring backend engineering, clean web interfaces,<br />
+  and lightweight skills for AI coding agents. Welcome to my little corner of GitHub.
 </p>
 
-## Things to explore
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
+    <img src="assets/divider-light.svg" alt="" width="100%" />
+  </picture>
+</p>
 
-### [CV Forge](https://github.com/PoiCat69/cv-forge)
+## Featured Projects
 
-A fork of [CV Forge](https://github.com/L3nvil/cv-forge), a browser-based résumé builder with live previews, customizable templates, and PDF export.
+<p align="center">
+  <a href="https://github.com/PoiCat69/TPM_BE_MiniProject2_eriko_BE3">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-telestock-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-telestock-light.svg" />
+      <img src="assets/card-telestock-light.svg" alt="TeleStock — TV warehouse inventory system" width="415" />
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/PoiCat69/cv-forge">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-cvforge-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-cvforge-light.svg" />
+      <img src="assets/card-cvforge-light.svg" alt="CV Forge — browser-based resume builder" width="415" />
+    </picture>
+  </a>
+  <br />
+  <br />
+  <a href="https://github.com/PoiCat69/context-keeper">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-contextkeeper-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-contextkeeper-light.svg" />
+      <img src="assets/card-contextkeeper-light.svg" alt="Context Keeper — AI agent session handoff skill" width="415" />
+    </picture>
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/PoiCat69/brutal-honesty-critic">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-critic-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="assets/card-critic-light.svg" />
+      <img src="assets/card-critic-light.svg" alt="Brutal Honesty Critic — evidence-based critique skill" width="415" />
+    </picture>
+  </a>
+</p>
 
-`React` · `TypeScript` · `Vite` · `Tailwind CSS`
+## Stack & Tools
 
-### [Context Keeper](https://github.com/PoiCat69/context-keeper)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg" />
+    <img src="assets/stack-light.svg" alt="Languages, web and backend stack, and AI tooling" width="100%" />
+  </picture>
+</p>
 
-An AI agent skill for checking session usage, saving a handoff, and picking up where you left off.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg" />
+    <img src="assets/divider-light.svg" alt="" width="100%" />
+  </picture>
+</p>
 
-`AI agents` · `Markdown` · `Python`
+<p align="center">
+  <img src="assets/chiikawa.gif" alt="Chiikawa characters enjoying a snack" width="420" />
+  <br />
+  <sub>Snack break — always time for a quick bite between commits.</sub>
+</p>
 
----
-
-<p align="center">Thanks for stopping by!</p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
+    <img src="assets/footer-light.svg" alt="Thanks for stopping by — PoiCat69" width="100%" />
+  </picture>
+</p>

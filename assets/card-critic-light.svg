@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 172" width="420" height="172" role="img" aria-label="Brutal Honesty Critic project card">
+  <defs>
+    <linearGradient id="card-bg-critic-light" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#FAF7F2"/>
+    </linearGradient>
+    <clipPath id="card-clip-critic-light">
+      <rect x="1.5" y="1.5" width="417" height="169" rx="18"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#card-clip-critic-light)">
+    <rect x="0" y="0" width="420" height="172" fill="url(#card-bg-critic-light)"/>
+    <!-- Subtle top pastel accent bar -->
+    <rect x="0" y="0" width="420" height="4.5" fill="#92C98A"/>
+    <!-- Soft emblem circle -->
+    <circle cx="376" cy="48" r="24" fill="#EFF9ED" stroke="#C9E2C4" stroke-width="1.2"/>
+    <g transform="translate(376,48) scale(1.15)">
+      <path d="M 0.0,-12.5 Q 3.2,-4.2 11.5,-1.0 Q 3.2,2.2 0.0,10.5 Q -3.2,2.2 -11.5,-1.0 Q -3.2,-4.2 0.0,-12.5 Z" fill="#F4C95D" opacity="1.0"/>
+      <circle cx="0" cy="-1" r="3" fill="#FFFDF9"/>
+      <circle cx="9.5" cy="-9" r="2.1" fill="#F2A7B8"/>
+      <circle cx="-9" cy="8.5" r="1.7" fill="#8AC0EA"/>
+    </g>
+
+    <!-- Repo title & subtitle -->
+    <text x="24" y="42" font-family="'Trebuchet MS', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="700" fill="#3A2D28">Brutal Honesty Critic</text>
+    <text x="24" y="61" font-family="'Cascadia Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="500" fill="#7A6A62">brutal-honesty-critic</text>
+
+    <!-- Concise 2-line description -->
+    <text x="24" y="88" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.2" fill="#6D5C54">Instruction-only AI agent skill for candid,</text>
+    <text x="24" y="107" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.2" fill="#6D5C54">evidence-based critiques of code, plans, and writing.</text>
+
+    <!-- Tech pills -->
+    <rect x="24" y="126" width="85" height="24" rx="12.0" fill="#EFF9ED" stroke="#C9E2C4" stroke-width="1.2"/>
+  <text x="66.5" y="142.1" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#467042">Agent Skill</text><rect x="117" y="126" width="81" height="24" rx="12.0" fill="#EFF9ED" stroke="#C9E2C4" stroke-width="1.2"/>
+  <text x="157.5" y="142.1" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#467042">Markdown</text><rect x="206" y="126" width="44" height="24" rx="12.0" fill="#EFF9ED" stroke="#C9E2C4" stroke-width="1.2"/>
+  <text x="228.0" y="142.1" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#467042">MIT</text>
+  </g>
+  <rect x="1.5" y="1.5" width="417" height="169" rx="18" fill="none" stroke="#E9DDD0" stroke-width="1.5"/>
+</svg>
