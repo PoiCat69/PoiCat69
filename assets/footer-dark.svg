@@ -93,11 +93,9 @@
     <path class="foot-spark-a" d="M 500.0,13.5 Q 501.3,16.7 504.5,18.0 Q 501.3,19.3 500.0,22.5 Q 498.7,19.3 495.5,18.0 Q 498.7,16.7 500.0,13.5 Z" fill="#A9D3F6" opacity="0.78"/>
 
     <!-- Sign-off text in Chiikawa sticker style -->
-    <text x="500" y="84" text-anchor="middle" font-family="'Cherry Bomb One', 'Fredoka', 'Hiragino Maru Gothic ProN', cursive, sans-serif" font-size="19" font-weight="400"
-          letter-spacing="0.3" fill="#23283D" stroke="#23283D"
-          stroke-width="6" stroke-linejoin="round" paint-order="stroke fill">Thanks for stopping by  ·  PoiCat69</text>
-    <text x="500" y="84" text-anchor="middle" font-family="'Cherry Bomb One', 'Fredoka', 'Hiragino Maru Gothic ProN', cursive, sans-serif" font-size="19" font-weight="400"
-          letter-spacing="0.3" fill="#FFF8E1">Thanks for stopping by  ·  PoiCat69</text>
+    <text x="500" y="84" text-anchor="middle" font-family="'Cherry Bomb One', 'Fredoka', 'Hiragino Maru Gothic ProN', cursive, sans-serif" font-size="19.5" font-weight="400" letter-spacing="0.3" fill="#23283D" stroke="#23283D" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill">Thanks for stopping by  ·  PoiCat69</text>
+    <text x="500" y="84" text-anchor="middle" font-family="'Cherry Bomb One', 'Fredoka', 'Hiragino Maru Gothic ProN', cursive, sans-serif" font-size="19.5" font-weight="400" letter-spacing="0.3" fill="#4A322B" stroke="#4A322B" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill">Thanks for stopping by  ·  PoiCat69</text>
+    <text x="500" y="84" text-anchor="middle" font-family="'Cherry Bomb One', 'Fredoka', 'Hiragino Maru Gothic ProN', cursive, sans-serif" font-size="19.5" font-weight="400" letter-spacing="0.3" fill="#FFF6D6" stroke="none">Thanks for stopping by  ·  PoiCat69</text>
     <text x="500" y="103" text-anchor="middle" font-family="'Mali', 'Hiragino Maru Gothic ProN', 'Segoe UI', cursive, sans-serif" font-size="11.4" font-weight="500"
           fill="#9E9AA8">Small steps, steady commits, good snacks.</text>
   </g>

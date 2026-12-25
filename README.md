@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  Hey, I'm <strong>PoiCat</strong> (Farrel) — exploring backend engineering, clean web interfaces,<br />
+  Hey, I'm <strong>PoiCat</strong> — exploring backend engineering, clean web interfaces,<br />
   and lightweight skills for AI coding agents. Welcome to my little corner of GitHub.
 </p>
 
